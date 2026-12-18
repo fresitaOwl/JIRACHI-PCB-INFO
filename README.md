@@ -1,3 +1,5 @@
+<img width="815" height="832" alt="Jirachi PCB back" src="https://github.com/user-attachments/assets/5328aad9-76c2-4797-a0d9-d3aeca420912" />
+<img width="776" height="762" alt="Jirachi PCB front" src="https://github.com/user-attachments/assets/f6d11e58-2cf4-4392-a58f-f5343ed29674" />
 # JIRACHI PCB INFO
 
 My business card is mostly meant to show off my designs and interests.
